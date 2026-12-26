@@ -1,0 +1,12 @@
+{
+  "alert": false,
+  "value": 3.5909,
+  "threshold": 3.0,
+  "margin": 0.5909,
+  "date": "20261221",
+  "unit": "kWh/m2/day",
+  "source": "NASA POWER",
+  "location": "Kuwait (29.376N, 47.977E)",
+  "reading_type": "ALLSKY_SFC_SW_DWN",
+  "fetched_at": "2026-12-26T04:38:11Z"
+}
