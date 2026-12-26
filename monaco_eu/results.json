@@ -1,0 +1,12 @@
+{
+  "alert": false,
+  "value": 9.7,
+  "threshold": 25.0,
+  "margin": -15.3,
+  "time_tag": "2026-12-26T23:00",
+  "unit": "ug/m3 PM2.5",
+  "source": "Open-Meteo air quality",
+  "location": "Monaco (43.7384N, 7.4246E)",
+  "reading_type": "PM2.5",
+  "fetched_at": "2026-12-26T04:38:11Z"
+}
