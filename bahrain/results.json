@@ -1,0 +1,12 @@
+{
+  "alert": false,
+  "value": 1.0,
+  "threshold": 5.0,
+  "margin": -4.0,
+  "time_tag": "2026-12-26T00:00:00",
+  "unit": "Kp index",
+  "source": "NOAA SWPC",
+  "location": "Bahrain (assigned global space weather)",
+  "reading_type": "planetary K index",
+  "fetched_at": "2026-12-26T04:38:11Z"
+}
